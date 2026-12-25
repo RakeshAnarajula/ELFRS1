@@ -1,0 +1,521 @@
+.why-us-sec.whyus-modern-sec {
+  position: relative;
+  padding: 6.5rem 0;
+  background: transparent !important;
+  overflow: hidden;
+  border-bottom: none !important;
+}
+
+.why-us-header {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.why-us-tagline {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #2563eb;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(37, 99, 235, 0.24);
+  padding: 0.38rem 1.05rem;
+  border-radius: 999px;
+  display: inline-block;
+  margin-bottom: 1.1rem;
+  backdrop-filter: blur(10px);
+}
+
+.why-us-header h2 {
+  font-size: var(--fs-h2);
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.why-us-header h2 .highlight-teal {
+  background: linear-gradient(120deg, #2563eb 0%, #2563eb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.why-us-subtitle {
+  font-size: var(--fs-subtitle);
+  color: #475569;
+  line-height: 1.65;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* Base 3D Tilt Utility */
+.whyus-3d-tilt-wrap {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease, background 0.35s ease;
+  will-change: transform;
+}
+
+.whyus-tilt-spotlight {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  border-radius: inherit;
+  transition: opacity 0.28s ease;
+  mix-blend-mode: soft-light;
+}
+
+/* Split Spotlight Layout: Left Content <-> Right Related Image */
+.whyus-spotlight-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  gap: 2.25rem;
+  align-items: stretch;
+  margin-bottom: 4.5rem;
+}
+
+.whyus-spotlight-left,
+.whyus-spotlight-right {
+  display: flex;
+  min-width: 0;
+}
+
+.whyus-spotlight-plain {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 0.75rem 0.5rem 0.75rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.65rem;
+}
+
+/* 5-Second Progress Bar */
+.whyus-timer-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.whyus-timer-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.whyus-step-pill {
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+}
+
+.whyus-timer-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #64748b;
+  font-family: var(--font-body);
+}
+
+.whyus-progress-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(203, 213, 225, 0.55);
+  overflow: hidden;
+}
+
+.whyus-progress-fill {
+  width: 100%;
+  height: 100%;
+  transform-origin: left center;
+  border-radius: 999px;
+}
+
+/* Active Left Copy */
+.whyus-active-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+}
+
+.whyus-active-title-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.whyus-active-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 1rem;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  flex-shrink: 0;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.18);
+}
+
+.whyus-active-badge {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.2rem;
+}
+
+.whyus-active-copy h3 {
+  font-size: clamp(1.35rem, 2vw, 1.6rem);
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.whyus-active-desc {
+  font-size: 0.96rem;
+  color: #475569;
+  line-height: 1.62;
+  margin: 0;
+}
+
+.whyus-active-points {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.whyus-active-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.94rem;
+  color: #475569;
+  line-height: 1.48;
+}
+
+/* Minimal Borderless Switcher Row (No Card Boxes) */
+.whyus-minimal-dots-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.25rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(15, 23, 42, 0.28);
+}
+
+.whyus-dot-link {
+  background: none;
+  border: none;
+  padding: 0.25rem 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.whyus-dot-circle {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #f8fafc;
+  transition: width 0.28s ease, background 0.28s ease;
+}
+
+.whyus-dot-link:hover,
+.whyus-dot-link.active {
+  color: #0f172a;
+  font-weight: 750;
+}
+
+.whyus-dot-link:hover .whyus-dot-circle,
+.whyus-dot-link.active .whyus-dot-circle {
+  width: 18px;
+  background: var(--dot-accent, #2563eb);
+}
+
+/* Right Side Synced HD Photography Showcase */
+.whyus-hd-visual-frame {
+  position: relative;
+  width: 100%;
+  min-height: 370px;
+  border-radius: 1.85rem;
+  overflow: hidden;
+  background: #0f172a;
+  border: 1px solid rgba(37, 99, 235, 0.28);
+  box-shadow: 0 28px 60px -18px rgba(15, 23, 42, 0.24);
+}
+
+.whyus-hd-media-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.whyus-hd-media-layer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.whyus-hd-color-wash {
+  position: absolute;
+  inset: 0;
+  transition: background 0.5s ease;
+  pointer-events: none;
+}
+
+.whyus-hd-top-hud {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.25rem;
+  z-index: 5;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  color: #0f172a;
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 0.48rem 1rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.22);
+}
+
+.whyus-hd-live-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.whyus-hd-bottom-hud {
+  position: absolute;
+  left: 1.25rem;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 5;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 1rem;
+  padding: 0.85rem 1.05rem;
+  color: #ffffff;
+}
+
+.whyus-hd-bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  color: #0f172a;
+  margin-bottom: 0.5rem;
+}
+
+.whyus-hd-progress-bg {
+  width: 100%;
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  overflow: hidden;
+}
+
+.whyus-hd-progress-fill {
+  width: 100%;
+  height: 100%;
+  transform-origin: left center;
+  border-radius: 999px;
+}
+
+/* Bottom Interactive 3D Value Pillars over Shared 3D Background */
+.whyus-pillars-stage {
+  position: relative;
+  padding: 1rem 0 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.whyus-pillars-grid {
+  position: relative;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.whyus-pillar-outer {
+  display: flex;
+}
+
+.whyus-pillar-card {
+  position: relative;
+  width: 100%;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  padding: 2.25rem 1.85rem;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(37, 99, 235, 0.22);
+  box-shadow: 0 18px 40px -16px rgba(15, 23, 42, 0.12);
+  text-align: left;
+  cursor: pointer;
+}
+
+.whyus-pillar-bg-photo {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 1;
+  pointer-events: none;
+  transition: transform 0.65s ease;
+}
+
+.whyus-pillar-bg-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  opacity: 0.34;
+  mix-blend-mode: multiply;
+  filter: grayscale(100%) contrast(1.15);
+  transition: opacity 0.4s ease, filter 0.4s ease, transform 0.65s ease;
+}
+
+.whyus-pillar-photo-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg,
+      rgba(255, 255, 255, 0.92) 0%,
+      rgba(255, 255, 255, 0.25) 56%,
+      rgba(255, 255, 255, 0.02) 100%);
+  transition: background 0.4s ease, opacity 0.4s ease;
+}
+
+.whyus-pillar-hover-fill {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: inherit;
+  will-change: clip-path;
+}
+
+.whyus-pillar-card:hover,
+.whyus-pillar-card.is-hovered {
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.whyus-pillar-card:hover .whyus-pillar-bg-photo img,
+.whyus-pillar-card.is-hovered .whyus-pillar-bg-photo img {
+  opacity: 0.24;
+  mix-blend-mode: screen;
+  filter: grayscale(100%) invert(1) contrast(1.2);
+}
+
+.whyus-pillar-card:hover .whyus-pillar-photo-scrim,
+.whyus-pillar-card.is-hovered .whyus-pillar-photo-scrim {
+  opacity: 0;
+}
+
+.whyus-pillar-body {
+  position: relative;
+  z-index: 4;
+}
+
+.whyus-pillar-icon-wrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 1rem;
+  background: var(--pillar-icon-bg, rgba(37, 99, 235, 0.1));
+  border: 1px solid var(--pillar-accent, rgba(37, 99, 235, 0.24));
+  color: var(--pillar-accent, #2563eb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 1.65rem;
+  transition: background 0.32s ease, color 0.32s ease, border-color 0.32s ease, box-shadow 0.32s ease;
+}
+
+.whyus-pillar-card:hover .whyus-pillar-icon-wrap,
+.whyus-pillar-card.is-hovered .whyus-pillar-icon-wrap {
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--pillar-accent, #2563eb);
+  border-color: #ffffff;
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.22);
+}
+
+.whyus-pillar-card h3 {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 0.75rem;
+}
+
+.whyus-pillar-card p {
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.br-desktop {
+  display: block;
+}
+
+@media (max-width: 1024px) {
+  .whyus-spotlight-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .whyus-hd-visual-frame {
+    min-height: 360px;
+  }
+
+  .whyus-pillars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .whyus-pillars-stage {
+    padding: 2.25rem 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .br-desktop {
+    display: none;
+  }
+
+  .whyus-selector-grid,
+  .whyus-pillars-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .whyus-hd-visual-frame {
+    min-height: 300px;
+  }
+
+  .why-us-sec.whyus-modern-sec {
+    padding: 4.5rem 0;
+  }
+}

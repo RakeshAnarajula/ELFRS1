@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540">
+  <defs>
+    <filter id="pencilCloud" x="-3%" y="-3%" width="106%" height="106%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="0.85" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <pattern id="rackHatch" width="8" height="8" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#475569" stroke-width="0.6" stroke-opacity="0.3"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="540" fill="#ffffff"/>
+
+  <g filter="url(#pencilCloud)" fill="none" stroke="#1e293b" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left Server Cabinet Door Frame -->
+    <g stroke-width="1.35">
+      <rect x="195" y="18" width="215" height="504" rx="4" fill="#ffffff"/>
+      <rect x="208" y="34" width="189" height="472" stroke-width="0.95" stroke="#475569"/>
+      <!-- Right Server Cabinet Door Frame -->
+      <rect x="424" y="18" width="228" height="504" rx="4" fill="#ffffff"/>
+      <rect x="437" y="34" width="202" height="472" stroke-width="0.95" stroke="#475569"/>
+      <!-- Central Cabinet Mullion & Vertical Latch Handles -->
+      <line x1="417" y1="12" x2="417" y2="528" stroke-width="1.5"/>
+      <rect x="380" y="218" width="16" height="46" rx="3" fill="#ffffff" stroke-width="1.35"/>
+      <line x1="388" y1="226" x2="388" y2="256" stroke-width="1"/>
+      <rect x="615" y="218" width="15" height="44" rx="3" fill="#ffffff" stroke-width="1.35"/>
+      <line x1="622.5" y1="226" x2="622.5" y2="254" stroke-width="1"/>
+      <!-- Far Left Partial Rack -->
+      <rect x="18" y="18" width="162" height="504" rx="4" fill="#ffffff"/>
+      <rect x="30" y="34" width="138" height="472" stroke-width="0.9" stroke="#64748b"/>
+      <rect x="150" y="218" width="15" height="44" rx="3" fill="#ffffff" stroke-width="1.25"/>
+    </g>
+
+    <!-- Upper Patch Switch Bays Inside Server Racks -->
+    <g stroke="#334155" stroke-width="1">
+      <rect x="220" y="46" width="165" height="82" fill="url(#rackHatch)"/>
+      <line x1="220" y1="87" x2="385" y2="87"/>
+      <line x1="302" y1="46" x2="302" y2="128"/>
+      <rect x="449" y="46" width="176" height="82" fill="url(#rackHatch)"/>
+      <line x1="449" y1="87" x2="625" y2="87"/>
+      <line x1="537" y1="46" x2="537" y2="128"/>
+    </g>
+
+    <!-- Horizontal Server Blade Trays & Shelves -->
+    <g stroke="#475569" stroke-width="0.95">
+      <line x1="214" y1="158" x2="391" y2="158"/>
+      <line x1="214" y1="242" x2="391" y2="242"/>
+      <line x1="214" y1="326" x2="391" y2="326"/>
+      <line x1="214" y1="412" x2="391" y2="412"/>
+
+      <line x1="443" y1="158" x2="633" y2="158"/>
+      <line x1="443" y1="242" x2="633" y2="242"/>
+      <line x1="443" y1="326" x2="633" y2="326"/>
+      <line x1="443" y1="412" x2="633" y2="412"/>
+
+      <line x1="36" y1="168" x2="162" y2="168"/>
+      <line x1="36" y1="258" x2="162" y2="258"/>
+      <line x1="36" y1="350" x2="162" y2="350"/>
+    </g>
+
+    <!-- Clean Sweeping Fiber-Optic Patch Cable Loops (matching server room scene) -->
+    <g stroke="#1e293b" stroke-width="1.25">
+      <!-- Left Cabinet Cables -->
+      <path d="M236,158 C216,192 222,226 254,238"/>
+      <path d="M250,158 C226,198 232,232 268,242"/>
+      <path d="M266,158 C242,202 250,236 286,242"/>
+      <path d="M352,158 C374,192 368,224 342,238"/>
+      <path d="M366,158 C386,196 380,230 354,242"/>
+
+      <path d="M238,246 C208,284 214,322 256,336"/>
+      <path d="M254,246 C222,288 228,328 274,342"/>
+      <path d="M342,248 C376,286 370,322 336,338"/>
+      <path d="M358,248 C388,290 382,328 346,342"/>
+
+      <path d="M242,332 C214,370 220,406 264,420"/>
+      <path d="M350,332 C382,368 374,404 338,418"/>
+
+      <!-- Right Cabinet Cables -->
+      <path d="M472,158 C446,194 452,226 488,240"/>
+      <path d="M488,158 C460,200 468,232 504,242"/>
+      <path d="M578,158 C606,192 600,224 566,238"/>
+      <path d="M594,158 C622,196 614,230 580,242"/>
+
+      <path d="M468,248 C438,286 446,322 486,338"/>
+      <path d="M486,248 C454,290 462,328 504,342"/>
+      <path d="M576,248 C610,284 604,322 568,338"/>
+      <path d="M594,248 C624,290 616,328 578,342"/>
+
+      <!-- Far Left Rack Cables -->
+      <path d="M120,168 C88,204 94,242 132,256"/>
+      <path d="M134,168 C102,210 108,246 146,258"/>
+      <path d="M114,264 C84,302 90,340 130,352"/>
+    </g>
+
+    <!-- Status LED Nodes along Vertical Bus Rails -->
+    <g fill="#1e293b" stroke="none">
+      <circle cx="302" cy="182" r="2.2"/><circle cx="302" cy="200" r="2.2"/><circle cx="302" cy="218" r="2.2"/>
+      <circle cx="302" cy="272" r="2.2"/><circle cx="302" cy="290" r="2.2"/><circle cx="302" cy="308" r="2.2"/>
+      <circle cx="302" cy="358" r="2.2"/><circle cx="302" cy="376" r="2.2"/><circle cx="302" cy="394" r="2.2"/>
+      <circle cx="537" cy="182" r="2.2"/><circle cx="537" cy="200" r="2.2"/><circle cx="537" cy="218" r="2.2"/>
+      <circle cx="537" cy="272" r="2.2"/><circle cx="537" cy="290" r="2.2"/><circle cx="537" cy="308" r="2.2"/>
+      <circle cx="690" cy="160" r="2.2"/><circle cx="690" cy="195" r="2.2"/><circle cx="690" cy="230" r="2.2"/>
+      <circle cx="690" cy="265" r="2.2"/><circle cx="690" cy="300" r="2.2"/><circle cx="740" cy="185" r="2.2"/>
+      <circle cx="740" cy="220" r="2.2"/><circle cx="740" cy="255" r="2.2"/><circle cx="740" cy="290" r="2.2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,124 @@
+.lusion-exact-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 99999;
+  overflow: hidden;
+  background: #000000;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  user-select: none;
+  pointer-events: all;
+  opacity: 1;
+  transition: opacity 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lusion-exact-overlay.is-expanding {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.lusion-exact-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate3d(-50%, -50%, 0) scale(1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform, opacity;
+  transition: transform 0.62s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.lusion-exact-center.is-zooming {
+  transform: translate3d(-50%, -50%, 0) scale(34);
+}
+
+/* Phase 1: Exact Lusion Thick Horizontal Bar */
+.lusion-exact-bar-track {
+  width: clamp(110px, 14vw, 175px);
+  height: clamp(18px, 2.2vw, 24px);
+  background: #2b2b2b;
+  overflow: hidden;
+}
+
+.lusion-exact-bar-fill {
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  transform-origin: left center;
+  will-change: transform;
+}
+
+/* Phase 2: Geometric Block "E" Mark (Entro Labs) */
+.lusion-exact-mark {
+  position: relative;
+  width: clamp(66px, 7.8vw, 98px);
+  height: clamp(82px, 9.5vw, 120px);
+  animation: lusionMarkSnap 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.lusion-exact-block {
+  position: absolute;
+  background: #ffffff;
+}
+
+.lusion-exact-block--spine {
+  top: 0;
+  left: 0;
+  width: 28%;
+  height: 100%;
+}
+
+.lusion-exact-block--top {
+  top: 0;
+  left: 28%;
+  width: 72%;
+  height: 22%;
+}
+
+.lusion-exact-block--mid {
+  top: 39%;
+  left: 28%;
+  width: 54%;
+  height: 22%;
+}
+
+.lusion-exact-block--bot {
+  bottom: 0;
+  left: 28%;
+  width: 72%;
+  height: 22%;
+}
+
+@keyframes lusionMarkSnap {
+  0% {
+    opacity: 0.4;
+    transform: scale(0.82);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Bottom-Left 3-Digit Counter */
+.lusion-exact-counter {
+  position: absolute;
+  left: clamp(1.25rem, 3vw, 2.5rem);
+  bottom: clamp(1rem, 2.5vw, 2rem);
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(3.2rem, 8.5vw, 6.4rem);
+  font-weight: 500;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+
+.lusion-exact-counter.is-hidden {
+  opacity: 0;
+  transform: translate3d(0, 12px, 0);
+}

@@ -1,0 +1,131 @@
+:root {
+  /* Fonts */
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+
+  /* Consistent Montserrat Type Scale */
+  --fs-h1: clamp(2.15rem, 3.8vw, 3.15rem);
+  --fs-h2: clamp(1.75rem, 2.9vw, 2.35rem);
+  --fs-h3: clamp(1.18rem, 1.5vw, 1.4rem);
+  --fs-subtitle: clamp(0.95rem, 1.1vw, 1.05rem);
+  --fs-body: 0.92rem;
+  --fs-small: 0.8rem;
+  --fs-badge: 0.72rem;
+
+  /* Colors - Light Theme default */
+  --color-bg: #ffffff;
+  --color-bg-alt: #f8fafc;
+  --color-card: #ffffff;
+  --color-card-hover: #ffffff;
+  --color-border: #e2e8f0;
+  --color-border-hover: #f8fafc;
+
+  --color-primary: #2563eb;
+  --color-primary-hover: #1e7ccb;
+  --color-primary-light: rgba(37, 99, 235, 0.08);
+  --color-accent: #2563eb;
+  --color-accent-hover: #1e7ccb;
+  --color-emerald: #2563eb;
+  --color-emerald-light: rgba(37, 99, 235, 0.1);
+  --color-rose: #2563eb;
+  --color-rose-light: rgba(37, 99, 235, 0.1);
+
+  /* Text */
+  --color-text-main: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-light: #64748b;
+  --color-text-dark: #334155;
+
+  /* Dark Theme Accents (for Footer, Stats Bar, Grower Card) */
+  --color-dark-bg: #0f172a;
+  --color-dark-card: #111d37;
+  --color-dark-border: rgba(255, 255, 255, 0.08);
+  --color-dark-text-main: #f8fafc;
+  --color-dark-text-muted: #94a3b8;
+
+  /* Gradients */
+  --grad-hero: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  --grad-primary: linear-gradient(135deg, #2563eb 0%, #1e7ccb 100%);
+
+  /* Shadows & Radius */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-lg: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 16px -6px rgba(15, 23, 42, 0.04);
+  --shadow-glow: 0 0 20px rgba(37, 99, 235, 0.2);
+
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Layout */
+  --container-max-width: 1400px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+html,
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-main);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+h1 {
+  font-size: var(--fs-h1);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  font-size: var(--fs-h2);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+p {
+  font-size: var(--fs-body);
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-body);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
